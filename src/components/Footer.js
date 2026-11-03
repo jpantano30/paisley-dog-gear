@@ -53,12 +53,12 @@ const Footer = () => {
 
         <nav className="social-row" aria-label="Social links">
           <a
-            href="https://www.instagram.com/tullytornado/?hl=en"
+            href="https://www.instagram.com/paisleydoggeartraining/"
             target="_blank"
             rel="noreferrer"
             className="social-btn"
-            aria-label="Instagram (Training)"
-            title="Instagram (Training)"
+            aria-label="Instagram - Paisley Dog Gear & Training"
+            title="Instagram - Paisley Dog Gear & Training"
           >
             <FaInstagram />
           </a>

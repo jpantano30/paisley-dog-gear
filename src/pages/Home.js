@@ -144,7 +144,7 @@ const Home = () => {
     ],
     "sameAs": [
       "https://www.facebook.com/PaisleyGearandTraining/",
-      "https://www.instagram.com/tullytornado/",
+      "https://www.instagram.com/paisleydoggeartraining/",
       "https://www.etsy.com/shop/PaisleyDogGear"
     ]
   };
@@ -249,9 +249,9 @@ const Home = () => {
           aria-labelledby="tully-instagram-title"
         >
           <div className="tully-instagram-heading">
-            <p className="tully-instagram-eyebrow">Follow Tully’s adventures</p>
-            <h2 id="tully-instagram-title">Tully’s latest posts</h2>
-            <p>Training clips, tricks, freestyle, and everyday life with the Paisley crew.</p>
+            <p className="tully-instagram-eyebrow">Follow Paisley Dog Gear &amp; Training</p>
+            <h2 id="tully-instagram-title">Latest from Instagram</h2>
+            <p>Training clips, custom gear, behind-the-scenes making, and everyday life with the Paisley crew.</p>
           </div>
           <div className="tully-instagram-feed">
             <div
@@ -426,6 +426,14 @@ const Home = () => {
                   Do More With Your Dog titles from Novice through Expert. We also train in
                   agility and keep building toward more advanced trick and performance goals.
                 </p>
+                <a
+                  className="dog-social"
+                  href="https://www.instagram.com/tullytornado/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Follow Tallulah @TullyTornado →
+                </a>
               </div>
             </article>
 
