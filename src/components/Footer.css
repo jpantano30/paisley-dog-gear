@@ -163,6 +163,22 @@
   line-height: 1.45;
 }
 
+.insurance-badge {
+  margin: 1.75rem auto 0;
+}
+
+.insurance-badge a {
+  display: inline-block;
+  max-width: 100%;
+}
+
+.insurance-badge img {
+  display: block;
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+}
+
 .commitment-text {
   max-width: 480px;
   margin: 1.25rem auto 0;
