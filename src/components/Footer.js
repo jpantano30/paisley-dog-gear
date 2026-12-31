@@ -152,21 +152,6 @@ const Footer = () => {
         </div>
       </div>
 
-      <div className="insurance-badge">
-        <a
-          href="https://www.business-insurers.com/"
-          title="Insured and Bonded via Business Insurers of the Carolinas"
-        >
-          <img
-            src="https://bic.ins-cdn.com/bic/1.png"
-            alt="Insured and Bonded via Business Insurers of the Carolinas"
-            width="310"
-            height="261"
-            loading="lazy"
-          />
-        </a>
-      </div>
-
       <p className="commitment-text">
         Committed to ongoing education and professional standards across the dog
         training industry.
